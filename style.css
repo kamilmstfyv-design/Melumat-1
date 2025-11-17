@@ -1,0 +1,120 @@
+/* ---------------- LIGHT MODE ---------------- */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+  color: #000;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+
+.dark-btn {
+  padding: 8px 16px;
+  cursor: pointer;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+}
+
+.table-wrapper {
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+}
+
+td.editable:hover {
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+/* ---------------- DARK MODE ---------------- */
+
+body.dark {
+  background: #1c1e22;
+  color: #f6f6f6;
+}
+
+body.dark table {
+  background: #2a2c2e;
+}
+
+body.dark th, 
+body.dark td {
+  border: 1px solid #444;
+}
+
+body.dark td.editable:hover {
+  background: #333;
+}
+
+body.dark .dark-btn {
+  background: #ddd;
+  color: #000;
+}
+
+/* ---------------- BLINK EFFECT ---------------- */
+
+.blink-green {
+  background: #00cc66 !important;
+  animation: blink 1s linear infinite;
+}
+
+.blink-yellow {
+  background: #ffd900 !important;
+  animation: blink 1s linear infinite;
+}
+
+.blink-red {
+  background: #ff4c4c !important;
+  animation: blink 1s linear infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: .3; }
+  50% { opacity: 1; }
+}
+
+table {
+  table-layout: fixed;
+}
+
+table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.status {
+    font-weight: bold;
+}
+
+table col:nth-child(1) { width: 4.49%; font-weight: 700; }   /* Status */
+table col:nth-child(2) { width: 5.99%; }   /* Otaq Plint */
+table col:nth-child(3) { width: 5.74%; }    /* ATS */
+table col:nth-child(4) { width: 16.73%; }   /* Adı */
+table col:nth-child(5) { width: 16.73%; }   /* Növü */
+table col:nth-child(6) { width: 5.29%; }    /* Beynəlxalq */
+
